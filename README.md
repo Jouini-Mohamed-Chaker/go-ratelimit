@@ -112,6 +112,10 @@ if err := limiter.Wait(ctx); err != nil {
 }
 ```
 
+## For More Examples
+
+Check out the **Documentation.md** in the repository for detailed examples, including usage with frameworks like Gin, Echo, and Gorilla, as well as a Docker setup. You can also refer to the full documentation on my website: [Click Here](https://jouini.dev/posts/go-rate-limiter-doc/)
+
 ## Use Cases
 
 - **API Rate Limiting**: Protect your APIs from abuse and ensure fair usage
